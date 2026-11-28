@@ -1,38 +1,56 @@
-\# Heart Disease Prediction
+\# Heart Disease Prediction Using Machine Learning
 
 
 
 \## Project Overview
 
-This project uses machine learning algorithms to predict the presence of heart disease based on patient health data.
+This project uses machine learning techniques to predict the presence of heart disease based on patient health-related features. The objective is to explore patient data, build classification models, and evaluate their performance.
 
 
 
 \## Dataset
 
-The dataset contains 180 records and 13 input features.
+The project uses two CSV files:
+
+\- `values.csv` – Patient input features
+
+\- `labels.csv` – Target labels
 
 
 
-Files:
+\## Technologies Used
 
-\- values.csv
+\- Python
 
-\- labels.csv
+\- Jupyter Notebook
+
+\- Pandas and NumPy
+
+\- Matplotlib and Seaborn
+
+\- Scikit-learn
+
+\- XGBoost
 
 
 
-\## Data Preprocessing
+\## Project Workflow
 
-\- Data cleaning
+1\. Data loading and inspection
 
-\- Exploratory Data Analysis (EDA)
+2\. Data cleaning and preprocessing
 
-\- Label Encoding
+3\. Exploratory Data Analysis (EDA)
 
-\- Feature Scaling using StandardScaler
+4\. Categorical data encoding
 
-\- Train-Test Split
+5\. Feature scaling
+
+6\. Train-test splitting
+
+7\. Model training and hyperparameter tuning
+
+8\. Model evaluation
 
 
 
@@ -46,47 +64,33 @@ Files:
 
 
 
-\## Model Performance
+\## Evaluation Metrics
+
+\- Accuracy
+
+\- Precision
+
+\- Recall
+
+\- F1-score
+
+\- Confusion Matrix
 
 
 
-| Model | Accuracy |
+\## Project Files
 
-|---|---:|
+\- `Heart\_Disease\_Prediction.ipynb` – Jupyter Notebook containing the project workflow
 
-| KNN | 88.89% |
+\- `values.csv` – Input dataset
 
-| SVM | 83.33% |
+\- `labels.csv` – Target dataset
 
-| XGBoost | 88.89% |
-
-
-
-\## Tools and Technologies
-
-\- Python
-
-\- Pandas
-
-\- NumPy
-
-\- Matplotlib
-
-\- Seaborn
-
-\- Scikit-learn
-
-\- XGBoost
-
-\- Jupyter Notebook
+\- `README.md` – Project documentation
 
 
 
-\## Conclusion
+\## Disclaimer
 
-KNN and XGBoost achieved the highest test accuracy of 88.89%. XGBoost achieved a higher recall for class 1 at 94%.
-
-
-
-This project is developed for educational purposes and is not intended for medical diagnosis.
+This project is developed for educational purposes only. It is not intended for medical diagnosis or clinical decision-making.
 
