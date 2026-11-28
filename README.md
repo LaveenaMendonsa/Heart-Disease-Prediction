@@ -1,96 +1,75 @@
-\# Heart Disease Prediction Using Machine Learning
+# Heart Disease Prediction Using Machine Learning
 
+## Overview
+This project focuses on predicting the presence of heart disease using machine learning classification algorithms. It explores patient health-related data, performs preprocessing, trains multiple models, and evaluates their performance.
 
+## Dataset
+The project uses the following files:
 
-\## Project Overview
+- `values.csv` – Contains patient input features.
+- `labels.csv` – Contains the target variable.
 
-This project uses machine learning techniques to predict the presence of heart disease based on patient health-related features. The objective is to explore patient data, build classification models, and evaluate their performance.
+## Tools and Technologies
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- XGBoost
 
+## Project Workflow
+1. Data Loading and Understanding
+2. Data Cleaning and Preprocessing
+3. Exploratory Data Analysis (EDA)
+4. Categorical Feature Encoding
+5. Feature Scaling
+6. Train-Test Split
+7. Model Building
+8. Hyperparameter Tuning using GridSearchCV
+9. Model Evaluation and Comparison
 
+## Machine Learning Models
+**1. K-Nearest Neighbors (KNN)**
 
-\## Dataset
+A distance-based classification algorithm used to classify patients based on their nearest data points.
 
-The project uses two CSV files:
+**2. Support Vector Machine (SVM)**
 
-\- `values.csv` – Patient input features
+A classification algorithm that identifies an optimal decision boundary between classes.
 
-\- `labels.csv` – Target labels
+**3. XGBoost Classifier**
 
+A gradient boosting algorithm that builds an ensemble of decision trees to improve predictive performance.
 
+## Model Evaluation
+The models are evaluated using:
 
-\## Technologies Used
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- Confusion Matrix
 
-\- Python
+## Project Structure
 
-\- Jupyter Notebook
+```text
+Heart-Disease-Prediction/
+│
+├── Heart_disease_prediction.ipynb
+├── values.csv
+├── labels.csv
+└── README.md
+```
 
-\- Pandas and NumPy
+## Key Learnings
+- Data preprocessing and feature engineering
+- Handling categorical variables
+- Feature scaling
+- Classification algorithms
+- Hyperparameter optimization
+- Model performance evaluation
 
-\- Matplotlib and Seaborn
-
-\- Scikit-learn
-
-\- XGBoost
-
-
-
-\## Project Workflow
-
-1\. Data loading and inspection
-
-2\. Data cleaning and preprocessing
-
-3\. Exploratory Data Analysis (EDA)
-
-4\. Categorical data encoding
-
-5\. Feature scaling
-
-6\. Train-test splitting
-
-7\. Model training and hyperparameter tuning
-
-8\. Model evaluation
-
-
-
-\## Machine Learning Models
-
-\- K-Nearest Neighbors (KNN)
-
-\- Support Vector Machine (SVM)
-
-\- XGBoost Classifier
-
-
-
-\## Evaluation Metrics
-
-\- Accuracy
-
-\- Precision
-
-\- Recall
-
-\- F1-score
-
-\- Confusion Matrix
-
-
-
-\## Project Files
-
-\- `Heart\_Disease\_Prediction.ipynb` – Jupyter Notebook containing the project workflow
-
-\- `values.csv` – Input dataset
-
-\- `labels.csv` – Target dataset
-
-\- `README.md` – Project documentation
-
-
-
-\## Disclaimer
-
-This project is developed for educational purposes only. It is not intended for medical diagnosis or clinical decision-making.
-
+## Disclaimer
+This project is created for educational purposes only. It is not intended for medical diagnosis or clinical decision-making.
